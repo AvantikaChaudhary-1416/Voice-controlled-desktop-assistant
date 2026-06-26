@@ -4,3 +4,4 @@ __pycache__/
 temp.wav
 voices/*.onnx
 voices/*.json
+test.py
